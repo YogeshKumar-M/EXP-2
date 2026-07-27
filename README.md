@@ -16,13 +16,17 @@ To study mode characteristics of reflex klystron and hence to determine mode num
 9. Cathode Ray Oscilloscope Scientech -801C 
 
 ## Experimental Setup:
+<img width="950" height="345" alt="image" src="https://github.com/user-attachments/assets/583191be-7c90-4105-bfe1-c4300831c843" />
+
+
+<img width="1102" height="460" alt="image" src="https://github.com/user-attachments/assets/cf3eb11f-5184-4194-a7cb-9f26ce57864b" />
+
 ## Theory 
 The Reflex Klystron is a microwave tube used as a microwave source in the lab. It makes  use of velocity modulation to transform a continuous electron beam into microwave power. Its  oscillation frequency can be varied over a wide band and it can be pulse and frequency modulated. 
 Electrons emitted from the cathode are accelerated by and pass through the positive resonator grid towards the reflector. The reflector is at a negative voltage with respect to cathode, and consequently it retard and finally reflects (reflex klystron) the electrons, which then turn back through the resonator grids: In case the klystron starts to oscillate, a hi-field exists between the resonator grids. The electron travelling through the grid will be either accelerated or retarded as the voltage changes in amplitude. Accelerated electrons leave the grid at an increased velocity and retarded electrons leave at a reduced velocity. Because of the difference in velocity the electrons leaving the grids will need different time to return (i.e., have different transit times).As a result of returning electron group together in bunches. This variation in velocity of the electrons is called velocity modulation. 
 
-<img width="950" height="345" alt="image" src="https://github.com/user-attachments/assets/583191be-7c90-4105-bfe1-c4300831c843" />
+<img width="796" height="400" alt="image" src="https://github.com/user-attachments/assets/a48e93be-0b8a-48ee-898f-0bd9f2d146e5" />
 
-<img width="1102" height="460" alt="image" src="https://github.com/user-attachments/assets/cf3eb11f-5184-4194-a7cb-9f26ce57864b" />
 
 As the electron bunches pass through the resonator grids, they interact with the voltage  between the grids. If the bunches pass through the grids at a time such that the electrons are  slowed downby the grid voltage energy will be delivered to the resonator and the klystron will  oscillate. Strongest oscillation will occur when transit time in the reflector resonator region n + ¾ cyclesof the resonator frequency, where ‘n’ an integer is including zero. If the bunches pass throughthe grids at a time such that the electrons are accelerated by the voltage, energy will be  removed from the resonator and no oscillations will occur. 
 
@@ -48,6 +52,9 @@ knob clockwise in supply slowly and watch VSWR meter set the voltage for  maximu
 Mechanical tuning depends on changing the width of cavity i.e. the effective I  capacitance and thus the resonant frequency of the klystron changes. The power output remains  same with tuning.Electronic tuning refers to change in repeller voltage causing a change in output frequency. However, the power output also changes. A measure of electronic tuning is given by  ‘Electronic tuning Sensitivity (ETS)’. This can be determined by taking the slope of the frequency characteristic of the modes. 
 
 
+## Observation
+
+<img width="833" height="425" alt="image" src="https://github.com/user-attachments/assets/b2c5964c-ed2a-4b37-8fd4-77ce4d0325dc" />
 
 
 CALCULATIONS: 
@@ -71,6 +78,7 @@ Precautions:
 
 ## Conclusion: 
 
+Thus the study mode characteristics of reflex klystron  to determine mode number, transit time electronic tuning range (ETR) and electronic tuning sensitivity (ETS) is fone.
 
 
 
