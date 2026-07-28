@@ -28,24 +28,24 @@ Electrons emitted from the cathode are accelerated by and pass through the posit
 <img width="796" height="400" alt="image" src="https://github.com/user-attachments/assets/a48e93be-0b8a-48ee-898f-0bd9f2d146e5" />
 
 
-As the electron bunches pass through the resonator grids, they interact with the voltage  between the grids. If the bunches pass through the grids at a time such that the electrons are  slowed downby the grid voltage energy will be delivered to the resonator and the klystron will  oscillate. Strongest oscillation will occur when transit time in the reflector resonator region n + ¾ cyclesof the resonator frequency, where ‘n’ an integer is including zero. If the bunches pass throughthe grids at a time such that the electrons are accelerated by the voltage, energy will be  removed from the resonator and no oscillations will occur. 
+As the electron bunches pass through the resonator grids, they interact with the voltage  between the grids. If the bunches pass through the grids at a time such that the electrons are  slowed downby the grid voltage energy will be delivered to the resonator and the klystron will  oscillate. Strongest oscillation will occur when transit time in the reflector resonator region n + ¾ cyclesof the resonator frequency, where ‘n’ an integer is including zero. If the bunches pass through the grids at a time such that the electrons are accelerated by the voltage, energy will be  removed from the resonator and no oscillations will occur. 
 
 ## Procedure: 
 1. Connect the components and equipment as shown in fig. A 
-2. Keep the control knob of klystron power supply as below:Mode switch : AM Beam voltage knob : Fully  
-anti-clockwiseRepeller voltage knob : Fully clockwise 
+2. Keep the control knob of klystron power supply as below :Mode switch : AM Beam voltage knob : Fully  
+anti-clockwise Reppeller voltage knob : Fully clockwise 
 Meter switch: Beam Voltage/Beam Current/ Repeller Voltage: Beam current Current 3. Rotate the frequency meter at one side (NOTE: Rotate frequency meter very  slowly). 
-4. Switch on the klystron power supply, V.S.W.R/CRO and cooling fan for the klystron tube.Wait for 1-2 minutes for the klystron to respond. 
+4. Switch on the klystron power supply, V.S.W.R/CRO and cooling fan for the klystron tube. Wait for 1-2 minutes for the klystron to respond. 
 5. Cathode voltage knob at minimum position gives a beam voltage  about 235V to 300V. Observe beam current on the meter by changing meter switch to  beam current position. “The beam current should not be more than 30mA”. (Try to set  Beam current at 20 mA by increasing/Decreasing beam voltage knob) 
-6. Now change the meter switch to repeller/reflector voltage position. 
-8. Decreasing the reflector/repeller voltage, record output power and frequency. 
-9. To measure frequency, switch the Mode-switch of klystron to AM mode and  observe output on CRO display. Use AM amplitude, frequency controls and controls on  Oscilloscope front panel try to get clear display on C.R.O. By rotating the frequency meter  observe for dip in theoutput and note the corresponding frequency. 
+6. Now change the meter switch to reppeller/reflector voltage position. 
+8. Decreasing the reflector/reppeller voltage, record output power and frequency. 
+9. To measure frequency, switch the Mode-switch of klystron to AM mode and  observe output on CRO display. Use AM amplitude, frequency controls and controls on  Oscilloscope front panel try to get clear display on C.R.O. By rotating the frequency meter  observe for dip in the output and note the corresponding frequency. 
 10. Put ‘ON’ the beam voltage switch and rotate the beam voltage  
 knob clockwise in supply slowly and watch VSWR meter set the voltage for  maximum deflection on the meter. 
-11. Change the repeller voltage slowly & watch the VSWR meter.  Set the voltage formaximum deflection on the meter. 
-12. Rotate the knob of frequency meter slowly and stop at that position where there islowest O/P on VSWR meter. 
+11. Change the reppeler voltage slowly & watch the VSWR meter.  Set the voltage for maximum deflection on the meter. 
+12. Rotate the knob of frequency meter slowly and stop at that position where there is lowest O/P on VSWR meter. 
 13. Read directly, the frequency meter between two horizontal fine marks. 
-14. Change the repeller voltage and read the power and frequency for each repeller voltage.
+14. Change the reppeller voltage and read the power and frequency for each reppeller voltage.
 
 
 ## Mechanical and Electronic Tuning 
@@ -54,22 +54,23 @@ Mechanical tuning depends on changing the width of cavity i.e. the effective I  
 
 ## Observation
 
-<img width="833" height="425" alt="image" src="https://github.com/user-attachments/assets/b2c5964c-ed2a-4b37-8fd4-77ce4d0325dc" />
+<img width="1414" height="508" alt="image" src="https://github.com/user-attachments/assets/33bd5a63-ab8f-4734-926b-b8a66e7ec245" />
+
 
 
 CALCULATIONS: 
 1. Tuning range of 1 ¾ mode is Po = 10(x/20) watts, where x is dB reading in  VSWR meter.(Include sample calculations/Display/plot/typical graph) 
 
-2. By taking the values of repeller voltage we can calculate the the mode number N1 = n + ¾ with V2 = 
+2. By taking the values of reppeller voltage we can calculate the the mode number N1 = n + ¾ with V2 = 
 N2 = (n +1) + ¾ with V1 = N1& N2 are respective modes numbers. 
 
 3. ETS (Electronic Tuning Sensitivity) = f2 - f1 / V2 – V1 MHz / V 
 Precautions: 
 4. Check the connections before switching on the kit. 
-5. Keep all the knobs in minimum position before going to switch ‘ON’ the powersupply of VSWR / Klystron power supplies. 
-6. Note: For klystron power supply “HT” should be ‘OFF’ before switching ‘ON’the main supply.
-7. Beam knob should be completely in anticlockwise direction and repeller voltageknob should be completely clockwise direction. 
-8. Switch on the main supply and give some warm up time to get current / accuratereading. 
+5. Keep all the knobs in minimum position before going to switch ‘ON’ the power supply of VSWR / Klystron power supplies. 
+6. Note: For klystron power supply “HT” should be ‘OFF’ before switching ‘ON’ the main supply.
+7. Beam knob should be completely in anticlockwise direction and reppeller voltage knob should be completely clockwise direction. 
+8. Switch on the main supply and give some warm up time to get current / accurate reading. 
 9. Connections should be done properly. 
 10. Don’t see directly inside the waveguide. 
 11. After the completion of experiment, before leaving the bench switch off themains keep all the knobs in minimum position (i.e.) as those are in rule 2. 
@@ -78,7 +79,7 @@ Precautions:
 
 ## Conclusion: 
 
-Thus the study mode characteristics of reflex klystron  to determine mode number, transit time electronic tuning range (ETR) and electronic tuning sensitivity (ETS) is fone.
+Thus the study mode characteristics of reflex klystron  to determine mode number, transit time electronic tuning range (ETR) and electronic tuning sensitivity (ETS) is done.
 
 
 
